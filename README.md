@@ -1,11 +1,11 @@
 ## Hi there 👋!
 ### I am Victor Rusakovich, client-side developer from Minsk, Belarus
 
-* 🔭 I’m currently working at [GP Solutions](https://gpsolutions.com/) (since August 2011<!--WORK RANGE:START-->, which is 5,593 days 📅, 15 Roman consulships 🏛️, 799 UFO sighting reports 🛸!<!--WORK RANGE:END-->)
+* 🔭 I’m currently working at [GP Solutions](https://gpsolutions.com/) (since August 2011<!--WORK RANGE:START-->, which is 5,594 days 📅, 537,024 coffee breaks ☕, 189 lunar months 🌙!<!--WORK RANGE:END-->)
 * 🌱 I’m currently learning JavaScript
 * 📫 nemiga@gmail.com (please, no spam)
 * [LinkedIn](https://www.linkedin.com/in/theghost/)
-* ⚡ Fun fact: <!--FUN FACT:START-->Sherlock Holmes NEVER said, "Elementary, my dear Watson."<!--FUN FACT:END-->
+* ⚡ Fun fact: <!--FUN FACT:START-->Al Capone`s business card said he was a used furniture dealer.<!--FUN FACT:END-->
 
 ### FrontEnd conferences and me
 
