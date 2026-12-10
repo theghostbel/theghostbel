@@ -1,11 +1,11 @@
 ## Hi there 👋!
 ### I am Victor Rusakovich, client-side developer from Minsk, Belarus
 
-* 🔭 I’m currently working at [GP Solutions](https://gpsolutions.com/) (since August 2011<!--WORK RANGE:START-->, which is 5,598 days 📅, 799 UFO sighting reports 🛸, 189 lunar months 🌙!<!--WORK RANGE:END-->)
+* 🔭 I’m currently working at [GP Solutions](https://gpsolutions.com/) (since August 2011<!--WORK RANGE:START-->, which is 5,600 days 📅, 107 dog years equivalent 🐕, 5,600 Groundhog Day loops 🐿️!<!--WORK RANGE:END-->)
 * 🌱 I’m currently learning JavaScript
 * 📫 nemiga@gmail.com (please, no spam)
 * [LinkedIn](https://www.linkedin.com/in/theghost/)
-* ⚡ Fun fact: <!--FUN FACT:START-->In Utah, it is illegal to swear in front of a dead person.<!--FUN FACT:END-->
+* ⚡ Fun fact: <!--FUN FACT:START-->What is called a "French kiss" in the English speaking world is known as an "English kiss" in France.<!--FUN FACT:END-->
 
 ### FrontEnd conferences and me
 
