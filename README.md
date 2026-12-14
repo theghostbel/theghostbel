@@ -1,11 +1,11 @@
 ## Hi there 👋!
 ### I am Victor Rusakovich, client-side developer from Minsk, Belarus
 
-* 🔭 I’m currently working at [GP Solutions](https://gpsolutions.com/) (since August 2011<!--WORK RANGE:START-->, which is 5,603 days 📅, 4,840,992,000 blinks of an eye 👁️, 5,455 Mars sols 🔴!<!--WORK RANGE:END-->)
+* 🔭 I’m currently working at [GP Solutions](https://gpsolutions.com/) (since August 2011<!--WORK RANGE:START-->, which is 5,604 days 📅, 59,336 Matrix red pill moments 💊, 5,604 Groundhog Day loops 🐿️!<!--WORK RANGE:END-->)
 * 🌱 I’m currently learning JavaScript
 * 📫 nemiga@gmail.com (please, no spam)
 * [LinkedIn](https://www.linkedin.com/in/theghost/)
-* ⚡ Fun fact: <!--FUN FACT:START-->A bull can inseminate 300 cows from one single ejaculation.<!--FUN FACT:END-->
+* ⚡ Fun fact: <!--FUN FACT:START-->One in eight million people has progeria, a disease that causes people to grow faster than they age.<!--FUN FACT:END-->
 
 ### FrontEnd conferences and me
 
