@@ -1,11 +1,11 @@
 ## Hi there 👋!
 ### I am Victor Rusakovich, client-side developer from Minsk, Belarus
 
-* 🔭 I’m currently working at [GP Solutions](https://gpsolutions.com/) (since August 2011<!--WORK RANGE:START-->, which is 5,612 days 📅, 23 Venus days 🌕, 107 dog years equivalent 🐕!<!--WORK RANGE:END-->)
+* 🔭 I’m currently working at [GP Solutions](https://gpsolutions.com/) (since August 2011<!--WORK RANGE:START-->, which is 5,613 days 📅, 190 lunar months 🌙, 4,849,632,000 blinks of an eye 👁️!<!--WORK RANGE:END-->)
 * 🌱 I’m currently learning JavaScript
 * 📫 nemiga@gmail.com (please, no spam)
 * [LinkedIn](https://www.linkedin.com/in/theghost/)
-* ⚡ Fun fact: <!--FUN FACT:START-->Buckingham Palace in England has over six hundred rooms.<!--FUN FACT:END-->
+* ⚡ Fun fact: <!--FUN FACT:START-->Czechs are the biggest consumers of beer per male in the world.<!--FUN FACT:END-->
 
 ### FrontEnd conferences and me
 
